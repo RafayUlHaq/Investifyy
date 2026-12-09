@@ -410,36 +410,8 @@ def dashboard():
              style.PURPLE_WASH, '#5B21B6'),
         ]))
 
-    st.divider()
 
-    # Research summary
-    st.subheader('What the Research Found')
-    html('<p class="inv-lede">Iteration 2 evaluated seven companies on 2018–2023 data. '
-         'Key findings across three result sets:</p>')
-    html(headline_tiles())
-    html(
-        '<div class="quiet-note">'
-        'The predictor has no established useful signal. Multiclass calibration preserves '
-        'varied raw classes, but nearly uniform probabilities require abstention, '
-        'so the policy shows Observe. This is disclosed explicitly throughout the analysis.'
-        '</div>'
-    )
 
-    more1, more2, _ = st.columns([1, 1, 2], gap='small')
-    more1.button(
-        'Mid-1 Studies',
-        key='ui_dash_mid1',
-        on_click=navigate,
-        args=('Experiments',),
-        width='stretch',
-    )
-    more2.button(
-        'Architecture & Design',
-        key='ui_dash_design',
-        on_click=navigate,
-        args=('Design',),
-        width='stretch',
-    )
 
 
 # ═════════════════════════════════════════════════════════════════════════
